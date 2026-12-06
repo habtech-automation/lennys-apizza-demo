@@ -1,4 +1,3 @@
-# Lenny's Apizza, London demo website
+# Braids by Shakes Demo Website
 
-Demo one page website built by Habtech for Lenny's Apizza, London.
-Static site, open index.html. Demo preview only, not the live website.
+One page demo preview built for Braids by Shakes Beauty Lounge (Ajah, Lagos) by Habtech. Not the live website.
