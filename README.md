@@ -1,3 +1,3 @@
-# Braids by Shakes Demo Website
+# Face & Body Madero Demo Website
 
-One page demo preview built for Braids by Shakes Beauty Lounge (Ajah, Lagos) by Habtech. Not the live website.
+One page demo preview built for Face & Body Madero (Al Khalidiya, Abu Dhabi) by Habtech. Not the live website.
